@@ -87,6 +87,14 @@ The JSON must follow this schema exactly:
   {
     "question": "string",
     "type": "Technical | Behavioral | Experience | Problem Solving | Leadership"
+  },
+  {
+    "question": "string",
+    "type": "Technical | Behavioral | Experience | Problem Solving | Leadership"
+  },
+  {
+    "question": "string",
+    "type": "Technical | Behavioral | Experience | Problem Solving | Leadership"
   }
 ]
 

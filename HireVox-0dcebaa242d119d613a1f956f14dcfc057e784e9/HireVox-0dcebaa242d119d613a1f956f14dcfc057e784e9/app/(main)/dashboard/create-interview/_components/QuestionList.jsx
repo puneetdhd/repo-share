@@ -95,7 +95,7 @@ function QuestionList({ formData, onCreateLink }) {
         setLoading(true);
         let result;
         try {
-            result = await axios.post('/api/ai-model', { ...formData });
+            result = await axios.post('https://hirevox.onrender.com/api/ai-model', { ...formData });
             console.log("Raw AI output:", result.data.content);
 
             let content = result.data.content;

@@ -75,7 +75,7 @@ function Interview() {
       formData.append("resume", file);
 
       const res = await axios.post(
-        "http://localhost:8000/api/v1/resume/upload",
+        "https://resume-parser-i8p4.onrender.com/api/v1/resume/upload",
         formData,
         {
           headers: { "Content-Type": "multipart/form-data" },
@@ -110,7 +110,7 @@ function Interview() {
       }
 
       // 🔹 Generate personalized questions from AI
-      const aiRes = await axios.post("/api/ai-model-2", {
+      const aiRes = await axios.post("https://hirevox.onrender.com/api/ai-model-2", {
         parsedResume,
       });
 

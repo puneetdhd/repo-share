@@ -19,8 +19,15 @@ FROM node:20-alpine AS runner
 WORKDIR /app
 
 ENV NODE_ENV=production
-# Disable Next.js telemetry for production
 ENV NEXT_TELEMETRY_DISABLED=1
+
+# Environment variables baked into the image
+ENV NEXT_PUBLIC_SUPABASE_URL=https://gpdtmfyrfygdpxlmfmup.supabase.co/
+ENV NEXT_PUBLIC_SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImdwZHRtZnlyZnlnZHB4bG1mbXVwIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTcyNjY1MzksImV4cCI6MjA3Mjg0MjUzOX0.7si8_sFgSauL5G5F42W0EGMg-P3_q-8Zkig6RtziVGM
+ENV NEXT_PUBLIC_HOST_URL=http://48qkt15vq1fbt59o18up05co3o.ingress.boogle.cloud/interview
+ENV NEXT_PUBLIC_VAPI_API_KEY=673f9288-26be-4712-a7ab-4ae69e0bd9a5
+ENV OPENROUTER_API_KEY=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
+ENV AKASH_API_KEY=sk-AkkvNiz3CLxB3cyW9Dbn-Q
 
 # Create a non-root user for security
 RUN addgroup --system --gid 1001 nodejs

@@ -137,7 +137,7 @@ function FormContainer({ onHandleInputChange , GoToNext}) {
     try {
       setLoadingAutoGen(true);
       const param = jobDescription ? jobDescription : jobPosition;
-      const response = await axios.post('/api/ai-model-3', { jobDescription: param });
+      const response = await axios.post('https://hirevox.onrender.com/api/ai-model-3', { jobDescription: param });
       const structuredDescription = response.data.structuredJobDescription;
       setJobDescription(structuredDescription);
       onHandleInputChange('jobDescription', structuredDescription);
